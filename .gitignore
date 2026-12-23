@@ -1,0 +1,18 @@
+# Never commit raw signing material or passwords
+*.jks
+*.p12
+*.pfx
+*.pass
+*.pem
+*.key
+*.keystore
+*.properties
+*.env
+.env*
+*recovery*.txt
+*Recovery*.txt
+private/
+out/
+build/
+.gradle/
+local.properties
